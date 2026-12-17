@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" width="760" height="300">
+<rect width="760" height="300" fill="#03150b"/><text x="16" y="34" font-family="sans-serif" font-size="20" font-weight="bold" fill="#ecfdf5">ARA 1324 · project costs</text>
+<text x="16" y="74" font-family="sans-serif" font-size="14" fill="#ecfdf5">Starter kit</text><rect x="240" y="56" width="60" height="24" rx="6" fill="#4ade80"/><text x="312" y="74" font-family="sans-serif" font-size="14" fill="#4ade80">45.00</text>
+<text x="16" y="118" font-family="sans-serif" font-size="14" fill="#ecfdf5">Sessions</text><rect x="240" y="100" width="32" height="24" rx="6" fill="#4ade80"/><text x="284" y="118" font-family="sans-serif" font-size="14" fill="#4ade80">24.00</text>
+<text x="16" y="162" font-family="sans-serif" font-size="14" fill="#ecfdf5">Prints</text><rect x="240" y="144" width="19" height="24" rx="6" fill="#4ade80"/><text x="271" y="162" font-family="sans-serif" font-size="14" fill="#4ade80">14.40</text>
+<text x="16" y="206" font-family="sans-serif" font-size="14" fill="#ecfdf5">Total</text><rect x="240" y="188" width="112" height="24" rx="6" fill="#4ade80"/><text x="364" y="206" font-family="sans-serif" font-size="14" fill="#4ade80">83.40</text>
+<text x="16" y="250" font-family="sans-serif" font-size="14" fill="#ecfdf5">Budget</text><rect x="240" y="232" width="405" height="24" rx="6" fill="#4ade80"/><text x="657" y="250" font-family="sans-serif" font-size="14" fill="#4ade80">300.00</text>
+</svg>
